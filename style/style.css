@@ -32,6 +32,23 @@
     cursor: pointer;
 }
 
+.section-heading{
+    max-width: 827px;
+    text-align: center;
+}
+
+.section-heading h2{
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+.section-heading p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    margin-bottom: 30px;
+    color: #757575;
+}
 
 /* Main Style */
 header{
@@ -96,4 +113,35 @@ nav ul a{
 #banner .banner-img img{
     max-width: 585px;
     vertical-align: middle;
+}
+
+#about{
+    padding-top: 130px;
+}
+
+#about .about-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    background-color: #FFF8F3;
+    text-align: center;
+    padding: 131px 156px;
+}
+
+#about .about-container .about-info{
+    display: flex;
+    justify-content: space-around;
+}
+
+.about-info .card p{
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    color: #757575;
+}
+.about-info .card h4{
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 30px;
+    color: black;
 }
