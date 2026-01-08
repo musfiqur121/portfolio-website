@@ -6,13 +6,15 @@
 }
 
 /* Shared Style */
-.font-open-sans> {
+
+.font-open-sans{
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
 }
 
 .logo h2{
     font-size: 45px;
+    font-weight: 800;
 }
 
 .color-orange{
@@ -27,6 +29,7 @@
     font-weight: bold;
     color: white;
     border-radius: 5px;
+    cursor: pointer;
 }
 
 
@@ -34,6 +37,9 @@
 header{
     background-color: #FFF8F3;
     padding-top: 51px;
+    background-image: url('../images/developer.png') , url('../images/header_bg.png');
+    background-position: top left, bottom right;
+    background-repeat: no-repeat;
 }
 nav{
     width: 71%;
@@ -52,4 +58,42 @@ nav .menu{
 nav ul a{
     text-decoration: none;
     font-size: 20px;
+    color: black;
+}
+
+#banner .banner-contant{
+    max-width: 585px;
+}
+
+#banner{
+    /* border: 1px solid red; */
+    margin: 47px 38px 0 230px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#banner .banner-contant h2{
+    font-size: 45px;
+    font-weight: 600;
+    color: #474747;
+    padding-bottom: 5px;
+}
+
+#banner .banner-contant h1{
+    font-size: 85px;
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+
+#banner .banner-contant p{
+    font-size: 18px;
+    line-height: 30px;
+    font-weight: 400;
+    padding-bottom: 30px;
+}
+
+#banner .banner-img img{
+    max-width: 585px;
+    vertical-align: middle;
 }
