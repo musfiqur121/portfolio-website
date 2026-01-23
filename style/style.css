@@ -35,6 +35,7 @@
 .section-heading{
     max-width: 827px;
     text-align: center;
+    margin: 0 auto;
 }
 
 .section-heading h2{
@@ -50,12 +51,17 @@
     color: #757575;
 }
 
+.text-center{
+    padding-top: 50px;
+    text-align: center;
+}
+
 /* Main Style */
 header{
     background-color: #FFF8F3;
     padding-top: 51px;
     background-image: url('../images/developer.png') , url('../images/header_bg.png');
-    background-position: top left, bottom right;
+    background-position: 38px 23px, bottom right;
     background-repeat: no-repeat;
 }
 nav{
@@ -115,6 +121,8 @@ nav ul a{
     vertical-align: middle;
 }
 
+/* Section-2 */
+
 #about{
     padding-top: 130px;
 }
@@ -144,4 +152,146 @@ nav ul a{
     font-weight: bold;
     line-height: 30px;
     color: black;
+}
+
+/* Section-3 */
+
+#skills{
+    padding-top: 130px;
+}
+
+#skills .skills-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+#skills .skills-container .skills-box{
+
+    display: flex;
+    gap: 24px;
+}
+
+.skills-box .skill-card{
+    padding: 30px;
+    /* border: 1px solid greenyellow; */
+    box-shadow: 0 6px 50px 0 #0000000c;
+}
+
+.skills-box .skill-card img{
+    max-width: 44px;
+    margin-bottom: 30px;
+}
+
+.skills-box .skill-card h3{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.skills-box .skill-card p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #757575;
+}
+
+/* Section- 4 */
+
+.resume-container hr{
+    margin: 30px 0;
+}
+#resume{
+    padding-top: 130px;
+}
+
+#resume .resume-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 113px auto 0;
+    display: flex;
+    gap: 24px;
+}
+
+.resume-container .section-title{
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #474747;
+}
+
+.resume-card{
+    max-width: 511px;
+    margin-right: 47px;
+}
+
+.resume-card .card-title{
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #474747;
+}
+
+.resume-card .card-info{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #757575;
+}
+
+.resume-card .card-text{
+    font-size: 16px;
+    line-height: 28px;
+    color: #757575;
+}
+
+/* Section- 5 */
+
+footer{
+    margin-top: 130px;
+    background-color: #FFF8F3;
+    padding: 130px 0;
+}
+
+footer .footer-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    gap: 116px;
+}
+
+.footer-container .social{
+    max-width: 562px;
+}
+
+.footer-container h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.footer-container .social p{
+    color: #474747;
+    font-size: 16px;
+    line-height: 28px;
+    margin-bottom: 30px;
+}
+
+.footer-container .icons a{
+    margin-right: 24px;
+} 
+
+.footer-container form input[type="text"], 
+.footer-container form input[type="email"],
+.footer-container form textarea
+{
+
+    width: 462px;
+    padding: 18px 30px;
+    border: none;
+    margin-bottom: 24px;
+    border-radius: 5px;
+}
+
+.footer-container form ::placeholder{
+    font-size: 18px;
 }
